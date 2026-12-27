@@ -1,0 +1,22 @@
+{
+  "name": "Jam Jam 的家 · 桃桃带路",
+  "short_name": "Jam Jam 的家",
+  "description": "我是小白猫桃桃，欢迎来 Jam Jam 的 3D 小屋。跟着爪印走，别跟丢啦！",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "browser",
+  "theme_color": "#faf4ec",
+  "background_color": "#faf4ec",
+  "icons": [
+    {
+      "src": "taotao-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "taotao-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
